@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-keeper",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Demand-driven plugin keeper for DSH: scout candidates, audit them, judge full-blood vs cut-down builds, close the gaps, verify with tests, and install with a reviewable evidence trail.",
   "license": "MIT",
   "author": "YansongG-HKU",
@@ -43,7 +43,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test \"test/*.test.mjs\""
+    "test": "node --test \"test/*.test.mjs\"",
+    "verify:release": "node scripts/verify-release.mjs"
   },
   "dsh": {
     "bundle": {
