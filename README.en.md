@@ -85,4 +85,4 @@ Record model and projections, blood scoring, decision gates, state machine, pers
 
 ## License
 
-MIT. Third-party licenses and attribution must be preserved when completing or forking a candidate; the record's `plan.upstream` requires them.
+MITNC-1.0; see [LICENSE](LICENSE). Third-party licenses and attribution must be preserved when completing or forking a candidate; the record's `plan.upstream` requires them.

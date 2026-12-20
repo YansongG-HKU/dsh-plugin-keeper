@@ -103,4 +103,4 @@ node --test "test/*.test.mjs"
 
 ## 许可
 
-MIT。第三方候选的 license 与署名在补齐/派生时必须保留，记录里的 `plan.upstream` 会强制要求填写。
+MITNC-1.0，见 [LICENSE](LICENSE)。第三方候选的 license 与署名在补齐/派生时必须保留，记录里的 `plan.upstream` 会强制要求填写。
